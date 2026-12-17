@@ -1,7 +1,7 @@
 {
-  "name": "knightbot",
+  "name": "HARYANVI",
   "version": "1.0.0",
-  "description": "WhatsApp Bot",
+  "description": "THIS IS PAGAL SQUADS ADDA GROUP AI ASSISTANT",
   "main": "index.js",
   "scripts": {
     "start": "node index.js",
